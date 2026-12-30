@@ -2,6 +2,8 @@
 
 Descriptive statistical analysis of how video performance on Korean YouTube varies with upload timing, upload cadence, video duration, and engagement — across 15 channels in Fashion, Mukbang, and Travel.
 
+**Team and my role.** A three-person team project from the Hanwha Aerospace Smart Data Analysis Course (August to September 2024). I was the team lead.
+
 *Python · pandas · SciPy · Matplotlib/Seaborn · YouTube Data API v3 · 15 channels, 2,125 videos.*
 
 ## Results at a Glance
